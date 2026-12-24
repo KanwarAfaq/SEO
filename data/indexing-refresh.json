@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-21T13:34:45.934Z",
+  "capturedAt": "2026-12-24T12:49:06.766Z",
   "source": "SEO native Search Console URL Inspection API",
   "sites": [
     {
@@ -8,7 +8,7 @@
       "domain": "anytool.online",
       "advanced": 40,
       "error": null,
-      "lastAttemptAt": "2026-12-21T13:34:45.934Z",
+      "lastAttemptAt": "2026-12-24T12:49:06.766Z",
       "inspectedUrls": [
         {
           "id": "anytool",
@@ -2346,7 +2346,7 @@
           "userCanonical": "https://anytool.online/zh-tw/categories/security",
           "googleCanonical": "https://anytool.online/zh-tw/categories/security",
           "lastCrawlTime": "2026-12-05T14:51:36Z",
-          "checkedAt": "2026-12-06T14:44:42.714Z"
+          "checkedAt": "2026-12-24T12:51:07.733Z"
         },
         {
           "id": "anytool",
@@ -2360,7 +2360,7 @@
           "userCanonical": "https://anytool.online/ur/categories/text",
           "googleCanonical": "https://anytool.online/ur/categories/text",
           "lastCrawlTime": "2026-12-04T14:46:31Z",
-          "checkedAt": "2026-12-06T14:44:36.835Z"
+          "checkedAt": "2026-12-24T12:51:01.106Z"
         },
         {
           "id": "anytool",
@@ -2373,36 +2373,36 @@
           "action": null,
           "userCanonical": "https://anytool.online/ar/categories/text",
           "googleCanonical": "https://anytool.online/ar/categories/text",
-          "lastCrawlTime": "2026-12-05T07:34:34Z",
-          "checkedAt": "2026-12-06T14:44:42.692Z"
+          "lastCrawlTime": "2026-12-10T16:28:03Z",
+          "checkedAt": "2026-12-24T12:51:01.695Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/categories/security",
-          "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
-          "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:44:36.370Z"
+          "status": "INDEXED",
+          "coverageState": "Submitted and indexed",
+          "verdict": "PASS",
+          "reason": "Indexed",
+          "action": null,
+          "userCanonical": "https://anytool.online/categories/security",
+          "googleCanonical": "https://anytool.online/categories/security",
+          "lastCrawlTime": "2026-12-21T04:19:27Z",
+          "checkedAt": "2026-12-24T12:50:55.342Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/zh-tw/categories/text",
-          "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
-          "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:44:30.223Z"
+          "status": "INDEXED",
+          "coverageState": "Submitted and indexed",
+          "verdict": "PASS",
+          "reason": "Indexed",
+          "action": null,
+          "userCanonical": "https://anytool.online/zh-tw/categories/text",
+          "googleCanonical": "https://anytool.online/zh-tw/categories/text",
+          "lastCrawlTime": "2026-12-20T22:57:46Z",
+          "checkedAt": "2026-12-24T12:50:54.342Z"
         },
         {
           "id": "anytool",
@@ -2416,7 +2416,7 @@
           "userCanonical": "https://anytool.online/categories/text",
           "googleCanonical": "https://anytool.online/categories/text",
           "lastCrawlTime": "2026-12-05T16:35:31Z",
-          "checkedAt": "2026-12-06T14:44:36.560Z"
+          "checkedAt": "2026-12-24T12:51:00.823Z"
         },
         {
           "id": "anytool",
@@ -2430,7 +2430,7 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:44:30.183Z"
+          "checkedAt": "2026-12-24T12:50:48.225Z"
         },
         {
           "id": "anytool",
@@ -2444,7 +2444,7 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:44:30.258Z"
+          "checkedAt": "2026-12-24T12:50:54.686Z"
         },
         {
           "id": "anytool",
@@ -2458,26 +2458,12 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:44:14.225Z"
+          "checkedAt": "2026-12-24T12:50:48.662Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/categories/developer",
-          "status": "NOT_INDEXED",
-          "coverageState": "URL is unknown to Google",
-          "verdict": "NEUTRAL",
-          "reason": "URL is unknown to Google",
-          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:44:14.048Z"
-        },
-        {
-          "id": "anytool",
-          "domain": "anytool.online",
-          "url": "https://anytool.online/ur/categories/general",
           "status": "NOT_INDEXED",
           "coverageState": "Discovered - currently not indexed",
           "verdict": "NEUTRAL",
@@ -2486,7 +2472,21 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:44:19.811Z"
+          "checkedAt": "2026-12-24T12:50:37.911Z"
+        },
+        {
+          "id": "anytool",
+          "domain": "anytool.online",
+          "url": "https://anytool.online/ur/categories/general",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T12:50:48.228Z"
         },
         {
           "id": "anytool",
@@ -2500,7 +2500,7 @@
           "userCanonical": "https://anytool.online/categories/general",
           "googleCanonical": "https://www.anytool.online/categories/general",
           "lastCrawlTime": "2026-12-06T12:25:11Z",
-          "checkedAt": "2026-12-06T14:44:13.684Z"
+          "checkedAt": "2026-12-24T12:50:32.093Z"
         },
         {
           "id": "anytool",
@@ -2514,7 +2514,7 @@
           "userCanonical": "https://anytool.online/ar/categories/general",
           "googleCanonical": "https://anytool.online/ar/categories/general",
           "lastCrawlTime": "2026-12-06T02:19:36Z",
-          "checkedAt": "2026-12-06T14:44:07.857Z"
+          "checkedAt": "2026-12-24T12:50:32.125Z"
         },
         {
           "id": "anytool",
@@ -2527,8 +2527,8 @@
           "action": null,
           "userCanonical": "https://anytool.online/zh-tw/categories/general",
           "googleCanonical": "https://anytool.online/zh-tw/categories/general",
-          "lastCrawlTime": "2026-12-05T19:53:49Z",
-          "checkedAt": "2026-12-06T14:44:07.363Z"
+          "lastCrawlTime": "2026-12-21T18:33:03Z",
+          "checkedAt": "2026-12-24T12:50:25.940Z"
         },
         {
           "id": "anytool",
@@ -2542,7 +2542,7 @@
           "userCanonical": "https://anytool.online/ur/categories/ai",
           "googleCanonical": "https://anytool.online/ur/categories/ai",
           "lastCrawlTime": "2026-11-19T06:28:37Z",
-          "checkedAt": "2026-12-06T14:44:07.756Z"
+          "checkedAt": "2026-12-24T12:50:31.726Z"
         },
         {
           "id": "anytool",
@@ -2556,26 +2556,12 @@
           "userCanonical": "https://anytool.online/ar/categories/ai",
           "googleCanonical": "https://anytool.online/ar/categories/ai",
           "lastCrawlTime": "2026-12-05T08:07:20Z",
-          "checkedAt": "2026-12-06T14:44:01.326Z"
+          "checkedAt": "2026-12-24T12:50:25.252Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/categories/ai",
-          "status": "NOT_INDEXED",
-          "coverageState": "URL is unknown to Google",
-          "verdict": "NEUTRAL",
-          "reason": "URL is unknown to Google",
-          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:44:01.673Z"
-        },
-        {
-          "id": "anytool",
-          "domain": "anytool.online",
-          "url": "https://anytool.online/zh-tw/categories/ai",
           "status": "NOT_INDEXED",
           "coverageState": "Discovered - currently not indexed",
           "verdict": "NEUTRAL",
@@ -2584,7 +2570,21 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:44:01.231Z"
+          "checkedAt": "2026-12-24T12:50:25.730Z"
+        },
+        {
+          "id": "anytool",
+          "domain": "anytool.online",
+          "url": "https://anytool.online/zh-tw/categories/ai",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T12:50:19.229Z"
         },
         {
           "id": "anytool",
@@ -2598,7 +2598,7 @@
           "userCanonical": "https://anytool.online/ur/categories/document",
           "googleCanonical": "https://anytool.online/ur/categories/document",
           "lastCrawlTime": "2026-12-05T22:29:27Z",
-          "checkedAt": "2026-12-06T14:43:50.612Z"
+          "checkedAt": "2026-12-24T12:50:18.940Z"
         },
         {
           "id": "anytool",
@@ -2611,13 +2611,27 @@
           "action": null,
           "userCanonical": "https://anytool.online/zh-tw/categories/document",
           "googleCanonical": "https://anytool.online/zh-tw/categories/document",
-          "lastCrawlTime": "2026-12-05T23:25:58Z",
-          "checkedAt": "2026-12-06T14:43:44.958Z"
+          "lastCrawlTime": "2026-12-22T19:04:30Z",
+          "checkedAt": "2026-12-24T12:50:08.260Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/ar/categories/document",
+          "status": "INDEXED",
+          "coverageState": "Submitted and indexed",
+          "verdict": "PASS",
+          "reason": "Indexed",
+          "action": null,
+          "userCanonical": "https://anytool.online/ar/categories/document",
+          "googleCanonical": "https://anytool.online/ar/categories/document",
+          "lastCrawlTime": "2026-12-06T22:15:31Z",
+          "checkedAt": "2026-12-24T12:50:19.498Z"
+        },
+        {
+          "id": "anytool",
+          "domain": "anytool.online",
+          "url": "https://anytool.online/categories/document",
           "status": "NOT_INDEXED",
           "coverageState": "URL is unknown to Google",
           "verdict": "NEUTRAL",
@@ -2626,35 +2640,21 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:43:44.973Z"
-        },
-        {
-          "id": "anytool",
-          "domain": "anytool.online",
-          "url": "https://anytool.online/categories/document",
-          "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
-          "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:43:44.508Z"
+          "checkedAt": "2026-12-24T12:50:02.282Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/ar/categories/image",
           "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
+          "coverageState": "Duplicate, Google chose different canonical than user",
           "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:43:38.578Z"
+          "reason": "Canonical or duplicate mismatch",
+          "action": "Check rel=canonical, duplicate URLs, redirects and internal links; use one preferred indexable URL",
+          "userCanonical": "https://anytool.online/ar/categories/image",
+          "googleCanonical": "https://www.anytool.online/ar/categories/image",
+          "lastCrawlTime": "2026-12-11T16:05:12Z",
+          "checkedAt": "2026-12-24T12:50:02.082Z"
         },
         {
           "id": "anytool",
@@ -2668,21 +2668,21 @@
           "userCanonical": "https://anytool.online/ur/categories/image",
           "googleCanonical": "https://anytool.online/ur/categories/image",
           "lastCrawlTime": "2026-12-05T13:04:04Z",
-          "checkedAt": "2026-12-06T14:43:38.577Z"
+          "checkedAt": "2026-12-24T12:50:01.576Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/categories/image",
           "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
+          "coverageState": "URL is unknown to Google",
           "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:43:38.383Z"
+          "checkedAt": "2026-12-24T12:49:55.497Z"
         },
         {
           "id": "anytool",
@@ -2696,7 +2696,7 @@
           "userCanonical": "https://anytool.online/zh-tw/categories/image",
           "googleCanonical": "https://anytool.online/zh-tw/categories/image",
           "lastCrawlTime": "2026-12-05T06:38:58Z",
-          "checkedAt": "2026-12-06T14:43:32.451Z"
+          "checkedAt": "2026-12-24T12:49:55.235Z"
         },
         {
           "id": "anytool",
@@ -2710,7 +2710,7 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:43:32.239Z"
+          "checkedAt": "2026-12-24T12:49:49.391Z"
         },
         {
           "id": "anytool",
@@ -2724,7 +2724,7 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T14:43:32.459Z"
+          "checkedAt": "2026-12-24T12:49:55.924Z"
         },
         {
           "id": "anytool",
@@ -2738,7 +2738,7 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T07:32:01.998Z"
+          "checkedAt": "2026-12-24T12:49:31.587Z"
         },
         {
           "id": "anytool",
@@ -2752,7 +2752,7 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T07:32:08.188Z"
+          "checkedAt": "2026-12-24T12:49:49.216Z"
         },
         {
           "id": "anytool",
@@ -2766,21 +2766,21 @@
           "userCanonical": "https://anytool.online/ur/accessibility",
           "googleCanonical": "https://anytool.online/ur/accessibility",
           "lastCrawlTime": "2026-12-06T02:01:58Z",
-          "checkedAt": "2026-12-06T07:32:08.486Z"
+          "checkedAt": "2026-12-24T12:49:49.071Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/ar/accessibility",
           "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
+          "coverageState": "URL is unknown to Google",
           "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T07:32:02.088Z"
+          "checkedAt": "2026-12-24T12:49:38.224Z"
         },
         {
           "id": "anytool",
@@ -2794,7 +2794,7 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-06T07:32:02.048Z"
+          "checkedAt": "2026-12-24T12:49:31.684Z"
         },
         {
           "id": "anytool",
@@ -2808,7 +2808,7 @@
           "userCanonical": "https://anytool.online/zh-tw/accessibility",
           "googleCanonical": "https://anytool.online/zh-tw/accessibility",
           "lastCrawlTime": "2026-11-09T18:34:59Z",
-          "checkedAt": "2026-12-05T07:45:21.017Z"
+          "checkedAt": "2026-12-24T12:49:31.902Z"
         },
         {
           "id": "anytool",
@@ -2822,21 +2822,21 @@
           "userCanonical": "https://anytool.online/ur/terms",
           "googleCanonical": "https://anytool.online/ur/terms",
           "lastCrawlTime": "2026-11-07T14:28:59Z",
-          "checkedAt": "2026-12-05T07:45:20.995Z"
+          "checkedAt": "2026-12-24T12:49:25.408Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/ar/terms",
-          "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
-          "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-05T07:45:14.892Z"
+          "status": "INDEXED",
+          "coverageState": "Submitted and indexed",
+          "verdict": "PASS",
+          "reason": "Indexed",
+          "action": null,
+          "userCanonical": "https://anytool.online/ar/terms",
+          "googleCanonical": "https://anytool.online/ar/terms",
+          "lastCrawlTime": "2026-12-20T12:06:56Z",
+          "checkedAt": "2026-12-24T12:49:24.866Z"
         },
         {
           "id": "anytool",
@@ -2850,7 +2850,7 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-05T07:45:14.890Z"
+          "checkedAt": "2026-12-24T12:49:18.997Z"
         },
         {
           "id": "anytool",
@@ -2863,8 +2863,8 @@
           "action": null,
           "userCanonical": "https://anytool.online/terms",
           "googleCanonical": "https://anytool.online/terms",
-          "lastCrawlTime": "2026-11-12T00:40:24Z",
-          "checkedAt": "2026-12-05T07:45:14.926Z"
+          "lastCrawlTime": "2026-12-11T17:43:27Z",
+          "checkedAt": "2026-12-24T12:49:25.429Z"
         },
         {
           "id": "anytool",
@@ -2878,21 +2878,21 @@
           "userCanonical": "https://anytool.online/zh-tw/terms",
           "googleCanonical": "https://anytool.online/zh-tw/terms",
           "lastCrawlTime": "2026-10-31T14:32:45Z",
-          "checkedAt": "2026-12-04T01:04:36.962Z"
+          "checkedAt": "2026-12-24T12:49:18.625Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/ar/sources",
-          "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
-          "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-04T01:04:37.045Z"
+          "status": "INDEXED",
+          "coverageState": "Submitted and indexed",
+          "verdict": "PASS",
+          "reason": "Indexed",
+          "action": null,
+          "userCanonical": "https://anytool.online/ar/sources",
+          "googleCanonical": "https://anytool.online/ar/sources",
+          "lastCrawlTime": "2026-12-05T12:46:05Z",
+          "checkedAt": "2026-12-24T12:49:18.739Z"
         },
         {
           "id": "anytool",
@@ -2906,21 +2906,21 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-04T01:04:30.811Z"
+          "checkedAt": "2026-12-24T06:03:43.906Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/sources",
           "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
+          "coverageState": "URL is unknown to Google",
           "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-04T01:04:30.830Z"
+          "checkedAt": "2026-12-24T06:03:50.264Z"
         },
         {
           "id": "anytool",
@@ -2934,7 +2934,7 @@
           "userCanonical": "https://anytool.online/ur/methodology",
           "googleCanonical": "https://anytool.online/ur/methodology",
           "lastCrawlTime": "2026-11-09T16:21:14Z",
-          "checkedAt": "2026-12-03T05:40:58.742Z"
+          "checkedAt": "2026-12-24T06:03:43.910Z"
         },
         {
           "id": "anytool",
@@ -2948,21 +2948,21 @@
           "userCanonical": "https://anytool.online/ar/methodology",
           "googleCanonical": "https://anytool.online/ar/methodology",
           "lastCrawlTime": "2026-11-02T06:30:40Z",
-          "checkedAt": "2026-12-04T01:04:30.832Z"
+          "checkedAt": "2026-12-24T06:03:50.243Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/zh-tw/methodology",
-          "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
-          "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-03T05:41:04.760Z"
+          "status": "INDEXED",
+          "coverageState": "Submitted and indexed",
+          "verdict": "PASS",
+          "reason": "Indexed",
+          "action": null,
+          "userCanonical": "https://anytool.online/zh-tw/methodology",
+          "googleCanonical": "https://anytool.online/zh-tw/methodology",
+          "lastCrawlTime": "2026-12-21T11:32:56Z",
+          "checkedAt": "2026-12-24T06:03:44.160Z"
         },
         {
           "id": "anytool",
@@ -2976,54 +2976,26 @@
           "userCanonical": "https://anytool.online/methodology",
           "googleCanonical": "https://anytool.online/methodology",
           "lastCrawlTime": "2026-11-28T09:49:52Z",
-          "checkedAt": "2026-12-03T05:40:58.649Z"
+          "checkedAt": "2026-12-23T06:00:04.945Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/ar/privacy",
-          "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
-          "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-03T05:40:58.647Z"
+          "status": "INDEXED",
+          "coverageState": "Submitted and indexed",
+          "verdict": "PASS",
+          "reason": "Indexed",
+          "action": null,
+          "userCanonical": "https://anytool.online/ar/privacy",
+          "googleCanonical": "https://anytool.online/ar/privacy",
+          "lastCrawlTime": "2026-12-18T05:23:31Z",
+          "checkedAt": "2026-12-23T06:00:04.928Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/ur/privacy",
-          "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
-          "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-03T05:40:52.624Z"
-        },
-        {
-          "id": "anytool",
-          "domain": "anytool.online",
-          "url": "https://anytool.online/zh-tw/privacy",
-          "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
-          "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-03T05:40:52.557Z"
-        },
-        {
-          "id": "anytool",
-          "domain": "anytool.online",
-          "url": "https://anytool.online/ur/contact",
           "status": "NOT_INDEXED",
           "coverageState": "URL is unknown to Google",
           "verdict": "NEUTRAL",
@@ -3032,12 +3004,26 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-03T05:40:46.440Z"
+          "checkedAt": "2026-12-23T05:59:58.753Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
-          "url": "https://anytool.online/privacy",
+          "url": "https://anytool.online/zh-tw/privacy",
+          "status": "NOT_INDEXED",
+          "coverageState": "Duplicate, Google chose different canonical than user",
+          "verdict": "NEUTRAL",
+          "reason": "Canonical or duplicate mismatch",
+          "action": "Check rel=canonical, duplicate URLs, redirects and internal links; use one preferred indexable URL",
+          "userCanonical": "https://anytool.online/zh-tw/privacy",
+          "googleCanonical": "https://www.anytool.online/zh-tw/privacy",
+          "lastCrawlTime": "2026-12-18T18:15:55Z",
+          "checkedAt": "2026-12-23T05:59:58.815Z"
+        },
+        {
+          "id": "anytool",
+          "domain": "anytool.online",
+          "url": "https://anytool.online/ur/contact",
           "status": "NOT_INDEXED",
           "coverageState": "Discovered - currently not indexed",
           "verdict": "NEUTRAL",
@@ -3046,7 +3032,21 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-03T05:40:52.533Z"
+          "checkedAt": "2026-12-22T06:43:56.100Z"
+        },
+        {
+          "id": "anytool",
+          "domain": "anytool.online",
+          "url": "https://anytool.online/privacy",
+          "status": "NOT_INDEXED",
+          "coverageState": "Duplicate, Google chose different canonical than user",
+          "verdict": "NEUTRAL",
+          "reason": "Canonical or duplicate mismatch",
+          "action": "Check rel=canonical, duplicate URLs, redirects and internal links; use one preferred indexable URL",
+          "userCanonical": "https://anytool.online/privacy",
+          "googleCanonical": "https://www.anytool.online/privacy",
+          "lastCrawlTime": "2026-12-18T20:38:20Z",
+          "checkedAt": "2026-12-23T05:59:58.775Z"
         },
         {
           "id": "anytool",
@@ -3060,26 +3060,12 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-03T05:40:46.516Z"
+          "checkedAt": "2026-12-22T06:43:56.112Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/ur",
-          "status": "NOT_INDEXED",
-          "coverageState": "URL is unknown to Google",
-          "verdict": "NEUTRAL",
-          "reason": "URL is unknown to Google",
-          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-03T05:40:46.436Z"
-        },
-        {
-          "id": "anytool",
-          "domain": "anytool.online",
-          "url": "https://anytool.online/ar",
           "status": "NOT_INDEXED",
           "coverageState": "Discovered - currently not indexed",
           "verdict": "NEUTRAL",
@@ -3088,21 +3074,35 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-03T05:40:35.806Z"
+          "checkedAt": "2026-12-22T06:43:49.991Z"
+        },
+        {
+          "id": "anytool",
+          "domain": "anytool.online",
+          "url": "https://anytool.online/ar",
+          "status": "INDEXED",
+          "coverageState": "Submitted and indexed",
+          "verdict": "PASS",
+          "reason": "Indexed",
+          "action": null,
+          "userCanonical": "https://anytool.online/ar",
+          "googleCanonical": "https://anytool.online/ar",
+          "lastCrawlTime": "2026-12-05T22:32:53Z",
+          "checkedAt": "2026-12-22T06:43:50.137Z"
         },
         {
           "id": "anytool",
           "domain": "anytool.online",
           "url": "https://anytool.online/ar/contact",
           "status": "NOT_INDEXED",
-          "coverageState": "URL is unknown to Google",
+          "coverageState": "Discovered - currently not indexed",
           "verdict": "NEUTRAL",
-          "reason": "URL is unknown to Google",
-          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "reason": "Discovered, not indexed",
+          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-03T05:40:30.458Z"
+          "checkedAt": "2026-12-22T06:43:50.002Z"
         },
         {
           "id": "anytool",
@@ -4240,14 +4240,14 @@
         }
       ],
       "totalPages": 302,
-      "sweepCompletedAt": "2026-12-21T13:36:48.910Z"
+      "sweepCompletedAt": "2026-12-24T12:51:18.167Z"
     },
     {
       "id": "scholarportal",
       "domain": "scholarportal.site",
       "advanced": 4,
       "error": null,
-      "lastAttemptAt": "2026-12-21T13:34:45.934Z",
+      "lastAttemptAt": "2026-12-24T12:49:06.766Z",
       "inspectedUrls": [
         {
           "id": "scholarportal",
@@ -9119,35 +9119,35 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-10-06T16:28:04.609Z"
+          "checkedAt": "2026-12-22T06:44:34.029Z"
         },
         {
           "id": "scholarportal",
           "domain": "scholarportal.site",
           "url": "https://scholarportal.site/blog/international-graduate-admissions-graduate-costs-944300ac93",
           "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
+          "coverageState": "URL is unknown to Google",
           "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-10-06T11:02:57.718Z"
+          "checkedAt": "2026-12-22T06:44:27.915Z"
         },
         {
           "id": "scholarportal",
           "domain": "scholarportal.site",
           "url": "https://scholarportal.site/blog/applying-to-grad-school-the-ultimate-guide-360d08647b",
           "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
+          "coverageState": "URL is unknown to Google",
           "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-10-06T04:39:36.076Z"
+          "checkedAt": "2026-12-22T06:44:27.901Z"
         },
         {
           "id": "scholarportal",
@@ -9741,29 +9741,29 @@
           "id": "scholarportal",
           "domain": "scholarportal.site",
           "url": "https://scholarportal.site/blog/how-to-find-scholarships-for-graduate-school-2572aeaeb7",
-          "status": "INDEXED",
-          "coverageState": "Submitted and indexed",
-          "verdict": "PASS",
-          "reason": "Indexed",
-          "action": null,
+          "status": "NOT_INDEXED",
+          "coverageState": "Crawled - currently not indexed",
+          "verdict": "NEUTRAL",
+          "reason": "Canonical or duplicate mismatch",
+          "action": "Check rel=canonical, duplicate URLs, redirects and internal links; use one preferred indexable URL",
           "userCanonical": "https://scholarportal.site/",
           "googleCanonical": "https://scholarportal.site/blog/how-to-find-scholarships-for-graduate-school-2572aeaeb7",
           "lastCrawlTime": "2026-09-21T23:05:11Z",
-          "checkedAt": "2026-10-06T16:28:10.993Z"
+          "checkedAt": "2026-12-22T06:44:34.013Z"
         },
         {
           "id": "scholarportal",
           "domain": "scholarportal.site",
           "url": "https://scholarportal.site/blog/grants-scholarships-graduate-ea7dd53586",
-          "status": "INDEXED",
-          "coverageState": "Submitted and indexed",
-          "verdict": "PASS",
-          "reason": "Indexed",
-          "action": null,
+          "status": "NOT_INDEXED",
+          "coverageState": "Crawled - currently not indexed",
+          "verdict": "NEUTRAL",
+          "reason": "Crawled, not indexed",
+          "action": "Evaluate originality, quality, duplication, helpfulness and internal links; avoid thin mass-produced pages",
           "userCanonical": "https://scholarportal.site/blog/grants-scholarships-graduate-ea7dd53586",
           "googleCanonical": "https://scholarportal.site/blog/grants-scholarships-graduate-ea7dd53586",
           "lastCrawlTime": "2026-09-27T07:27:08Z",
-          "checkedAt": "2026-10-06T11:03:04.308Z"
+          "checkedAt": "2026-12-22T06:44:27.974Z"
         },
         {
           "id": "scholarportal",
@@ -14734,31 +14734,199 @@
           "googleCanonical": null,
           "lastCrawlTime": null,
           "checkedAt": "2026-12-20T05:00:19.770Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/opportunity/b0baa666-c430-4410-bd37-97a9a579af9e/blog",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T12:51:34.254Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/blog/how-to-get-scholarships-for-a-master-s-degree-sources-and-tips-legalcl-f2a760cffd",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T12:51:27.922Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/opportunity/b042daf8-218e-43e9-acf8-7980ff21e2de/blog",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T12:51:27.916Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/opportunity/67718048-56aa-4b86-8b08-7e6c20d43db2/blog",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T12:51:27.819Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/opportunity/1d459ef8-0268-4939-b46d-5fa7df5b8ad0/blog",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T06:04:32.917Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/blog/admissions-for-graduate-schools-faculty-of-science-and-engineering-was-4547a8f618",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T06:04:27.651Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/opportunity/fe14a9f6-7d3a-4fb4-9536-a7c23191b2bd/blog",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T06:04:26.884Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/opportunity/9aedd1bd-0913-4e5e-bd38-291854e154ff/blog",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T06:04:26.806Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/opportunity/35699dd9-3561-4079-9583-363c5d670e0e/blog",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-23T06:00:49.238Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/opportunity/8fafa82d-a323-4bc4-ab56-d12b1d1b1ed5/blog",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-23T06:00:43.245Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/opportunity/ce5a8c55-65be-4b46-9421-fb7fbf743420/blog",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-23T06:00:43.185Z"
+        },
+        {
+          "id": "scholarportal",
+          "domain": "scholarportal.site",
+          "url": "https://scholarportal.site/blog/scholarships-oxford-university-ebaecafd17",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-23T06:00:43.004Z"
         }
       ],
-      "totalPages": 749,
-      "sweepCompletedAt": "2026-12-21T13:37:13.052Z"
+      "totalPages": 761,
+      "sweepCompletedAt": "2026-12-24T12:51:38.597Z"
     },
     {
       "id": "kmafaq-site",
       "domain": "kmafaq.site",
       "advanced": 0,
       "error": null,
-      "lastAttemptAt": "2026-12-21T13:34:45.934Z",
+      "lastAttemptAt": "2026-12-24T12:49:06.766Z",
       "inspectedUrls": [
         {
           "id": "kmafaq-site",
           "domain": "kmafaq.site",
           "url": "https://kmafaq.site/blog/github-pages-react-deployment",
           "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
+          "coverageState": "URL is unknown to Google",
           "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-15T19:33:01.704Z"
+          "checkedAt": "2026-12-23T06:00:32.532Z"
         },
         {
           "id": "kmafaq-site",
@@ -14779,14 +14947,14 @@
           "domain": "kmafaq.site",
           "url": "https://kmafaq.site/blog/roman-urdu-nlp-challenges",
           "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
+          "coverageState": "URL is unknown to Google",
           "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-14T14:04:51.239Z"
+          "checkedAt": "2026-12-22T06:44:17.522Z"
         },
         {
           "id": "kmafaq-site",
@@ -14827,8 +14995,8 @@
           "action": null,
           "userCanonical": "https://kmafaq.site/blog/air-quality-deep-learning",
           "googleCanonical": "https://kmafaq.site/blog/air-quality-deep-learning",
-          "lastCrawlTime": "2026-12-06T08:12:05Z",
-          "checkedAt": "2026-12-15T19:33:02.171Z"
+          "lastCrawlTime": "2026-12-21T16:42:59Z",
+          "checkedAt": "2026-12-23T06:00:32.495Z"
         },
         {
           "id": "kmafaq-site",
@@ -14937,7 +15105,7 @@
       "domain": "kmafaq.online",
       "advanced": 2,
       "error": null,
-      "lastAttemptAt": "2026-12-21T13:34:45.934Z",
+      "lastAttemptAt": "2026-12-24T12:49:06.766Z",
       "inspectedUrls": [
         {
           "id": "kmafaq-online",
@@ -24724,17 +24892,171 @@
           "googleCanonical": null,
           "lastCrawlTime": null,
           "checkedAt": "2026-12-19T05:11:45.880Z"
+        },
+        {
+          "id": "kmafaq-online",
+          "domain": "kmafaq.online",
+          "url": "https://kmafaq.online/blog/ukraine-christmas-ceasefire-feasibility",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T12:51:55.009Z"
+        },
+        {
+          "id": "kmafaq-online",
+          "domain": "kmafaq.online",
+          "url": "https://kmafaq.online/blog/imf-reforms-economic-recovery-pakistan",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T12:51:54.736Z"
+        },
+        {
+          "id": "kmafaq-online",
+          "domain": "kmafaq.online",
+          "url": "https://kmafaq.online/blog/psl-financial-sustainability-big-signings",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T06:04:07.701Z"
+        },
+        {
+          "id": "kmafaq-online",
+          "domain": "kmafaq.online",
+          "url": "https://kmafaq.online/blog/turbat-airport-upgrade-connectivity-tourism",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T06:04:01.799Z"
+        },
+        {
+          "id": "kmafaq-online",
+          "domain": "kmafaq.online",
+          "url": "https://kmafaq.online/blog/pakistani-astronaut-zeeshan-ali-shenzhou-24-space-cooperation",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T06:04:01.633Z"
+        },
+        {
+          "id": "kmafaq-online",
+          "domain": "kmafaq.online",
+          "url": "https://kmafaq.online/blog/gohar-shah-psl-ipl-debate-analysis",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-24T06:04:01.444Z"
+        },
+        {
+          "id": "kmafaq-online",
+          "domain": "kmafaq.online",
+          "url": "https://kmafaq.online/blog/gold-price-trends-pakistan-investors-20261222-1630",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-23T06:00:20.145Z"
+        },
+        {
+          "id": "kmafaq-online",
+          "domain": "kmafaq.online",
+          "url": "https://kmafaq.online/blog/google-gemini-helium-robotics-south-asia",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-23T06:00:20.129Z"
+        },
+        {
+          "id": "kmafaq-online",
+          "domain": "kmafaq.online",
+          "url": "https://kmafaq.online/blog/jonny-bairstow-islambad-united-psl-contract",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-23T06:00:20.032Z"
+        },
+        {
+          "id": "kmafaq-online",
+          "domain": "kmafaq.online",
+          "url": "https://kmafaq.online/blog/pakistan-austerity-2027-coping-tips",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-22T06:44:06.206Z"
+        },
+        {
+          "id": "kmafaq-online",
+          "domain": "kmafaq.online",
+          "url": "https://kmafaq.online/blog/pakistan-austerity-2027-fuel-cut",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-22T06:44:06.193Z"
         }
       ],
-      "totalPages": 699,
-      "sweepCompletedAt": "2026-12-21T13:37:37.570Z"
+      "totalPages": 710,
+      "sweepCompletedAt": "2026-12-24T12:52:02.307Z"
     },
     {
       "id": "worksheet",
       "domain": "worksheet.live",
-      "advanced": 0,
+      "advanced": 5,
       "error": null,
-      "lastAttemptAt": "2026-12-21T13:34:45.934Z",
+      "lastAttemptAt": "2026-12-24T12:49:06.766Z",
       "inspectedUrls": [
         {
           "id": "worksheet",
@@ -25007,14 +25329,14 @@
           "domain": "worksheet.live",
           "url": "https://worksheet.live/worksheets/handwriting-sentences-practice",
           "status": "NOT_INDEXED",
-          "coverageState": "Discovered - currently not indexed",
+          "coverageState": "URL is unknown to Google",
           "verdict": "NEUTRAL",
-          "reason": "Discovered, not indexed",
-          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-16T11:44:35.257Z"
+          "checkedAt": "2026-12-24T06:03:33.529Z"
         },
         {
           "id": "worksheet",
@@ -25028,7 +25350,7 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-16T11:44:29.165Z"
+          "checkedAt": "2026-12-24T06:03:27.404Z"
         },
         {
           "id": "worksheet",
@@ -25042,7 +25364,7 @@
           "userCanonical": null,
           "googleCanonical": "https://worksheet.live/worksheets/sight-words-practice",
           "lastCrawlTime": "2026-10-30T13:07:40Z",
-          "checkedAt": "2026-12-16T11:44:29.163Z"
+          "checkedAt": "2026-12-24T06:03:27.423Z"
         },
         {
           "id": "worksheet",
@@ -25056,21 +25378,21 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-16T11:44:29.137Z"
+          "checkedAt": "2026-12-24T06:03:27.576Z"
         },
         {
           "id": "worksheet",
           "domain": "worksheet.live",
           "url": "https://worksheet.live/worksheets/counting-to-ten",
           "status": "NOT_INDEXED",
-          "coverageState": "URL is unknown to Google",
+          "coverageState": "Discovered - currently not indexed",
           "verdict": "NEUTRAL",
-          "reason": "URL is unknown to Google",
-          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "reason": "Discovered, not indexed",
+          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-15T19:32:17.886Z"
+          "checkedAt": "2026-12-23T05:59:48.038Z"
         },
         {
           "id": "worksheet",
@@ -25084,7 +25406,7 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-15T19:32:11.272Z"
+          "checkedAt": "2026-12-23T05:59:41.925Z"
         },
         {
           "id": "worksheet",
@@ -25098,7 +25420,7 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-15T19:32:11.447Z"
+          "checkedAt": "2026-12-23T05:59:41.924Z"
         },
         {
           "id": "worksheet",
@@ -25112,21 +25434,21 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-15T19:32:11.277Z"
+          "checkedAt": "2026-12-23T05:59:41.815Z"
         },
         {
           "id": "worksheet",
           "domain": "worksheet.live",
           "url": "https://worksheet.live/worksheets/multiplication-facts-2-to-5",
           "status": "NOT_INDEXED",
-          "coverageState": "URL is unknown to Google",
+          "coverageState": "Discovered - currently not indexed",
           "verdict": "NEUTRAL",
-          "reason": "URL is unknown to Google",
-          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "reason": "Discovered, not indexed",
+          "action": "Improve important pages, relevant internal linking, sitemap accuracy and crawl accessibility",
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-14T14:04:08.060Z"
+          "checkedAt": "2026-12-22T06:43:40.313Z"
         },
         {
           "id": "worksheet",
@@ -25140,26 +25462,12 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-14T14:04:07.953Z"
+          "checkedAt": "2026-12-22T06:43:40.220Z"
         },
         {
           "id": "worksheet",
           "domain": "worksheet.live",
           "url": "https://worksheet.live/guides/word-search-maker-guide",
-          "status": "NOT_INDEXED",
-          "coverageState": "URL is unknown to Google",
-          "verdict": "NEUTRAL",
-          "reason": "URL is unknown to Google",
-          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
-          "userCanonical": null,
-          "googleCanonical": null,
-          "lastCrawlTime": null,
-          "checkedAt": "2026-12-14T14:04:01.829Z"
-        },
-        {
-          "id": "worksheet",
-          "domain": "worksheet.live",
-          "url": "https://worksheet.live/guides/cursive-writing-practice-worksheets",
           "status": "NOT_INDEXED",
           "coverageState": "Discovered - currently not indexed",
           "verdict": "NEUTRAL",
@@ -25168,7 +25476,21 @@
           "userCanonical": null,
           "googleCanonical": null,
           "lastCrawlTime": null,
-          "checkedAt": "2026-12-14T14:04:01.532Z"
+          "checkedAt": "2026-12-22T06:43:34.157Z"
+        },
+        {
+          "id": "worksheet",
+          "domain": "worksheet.live",
+          "url": "https://worksheet.live/guides/cursive-writing-practice-worksheets",
+          "status": "NOT_INDEXED",
+          "coverageState": "URL is unknown to Google",
+          "verdict": "NEUTRAL",
+          "reason": "URL is unknown to Google",
+          "action": "Inspect the URL in Search Console and compare the Google-selected and declared canonicals",
+          "userCanonical": null,
+          "googleCanonical": null,
+          "lastCrawlTime": null,
+          "checkedAt": "2026-12-22T06:43:34.094Z"
         },
         {
           "id": "worksheet",
@@ -25210,7 +25532,7 @@
           "userCanonical": "https://worksheet.live/reading",
           "googleCanonical": "https://worksheet.live/reading",
           "lastCrawlTime": "2026-12-10T17:45:25Z",
-          "checkedAt": "2026-12-17T05:51:51.173Z"
+          "checkedAt": "2026-12-24T12:52:19.114Z"
         },
         {
           "id": "worksheet",
@@ -25223,8 +25545,8 @@
           "action": null,
           "userCanonical": "https://worksheet.live/math",
           "googleCanonical": "https://worksheet.live/math",
-          "lastCrawlTime": "2026-12-03T10:49:49Z",
-          "checkedAt": "2026-12-17T05:51:51.228Z"
+          "lastCrawlTime": "2026-12-10T01:42:41Z",
+          "checkedAt": "2026-12-24T12:52:19.513Z"
         },
         {
           "id": "worksheet",
@@ -25238,7 +25560,7 @@
           "userCanonical": "https://worksheet.live/create/word-scramble",
           "googleCanonical": "https://worksheet.live/create/word-scramble",
           "lastCrawlTime": "2026-12-10T02:01:01Z",
-          "checkedAt": "2026-12-17T05:51:44.972Z"
+          "checkedAt": "2026-12-24T12:52:13.233Z"
         },
         {
           "id": "worksheet",
@@ -25252,7 +25574,7 @@
           "userCanonical": "https://worksheet.live/create/missing-letters",
           "googleCanonical": "https://worksheet.live/create/missing-letters",
           "lastCrawlTime": "2026-12-11T12:59:45Z",
-          "checkedAt": "2026-12-17T05:51:44.945Z"
+          "checkedAt": "2026-12-24T12:52:13.081Z"
         },
         {
           "id": "worksheet",
@@ -25266,7 +25588,7 @@
           "userCanonical": "https://worksheet.live/about",
           "googleCanonical": "https://worksheet.live/about",
           "lastCrawlTime": "2026-11-19T23:42:24Z",
-          "checkedAt": "2026-12-17T05:51:44.993Z"
+          "checkedAt": "2026-12-24T12:52:12.922Z"
         },
         {
           "id": "worksheet",
@@ -25280,7 +25602,7 @@
           "userCanonical": "https://worksheet.live/create/word-search",
           "googleCanonical": "https://worksheet.live/create/word-search",
           "lastCrawlTime": "2026-12-10T17:19:48Z",
-          "checkedAt": "2026-12-16T11:44:35.250Z"
+          "checkedAt": "2026-12-24T06:03:33.513Z"
         },
         {
           "id": "worksheet",
@@ -25294,7 +25616,7 @@
           "userCanonical": "https://worksheet.live/worksheets/alphabet-tracing-adventure",
           "googleCanonical": "https://worksheet.live/worksheets/alphabet-tracing-adventure",
           "lastCrawlTime": "2026-11-10T06:43:27Z",
-          "checkedAt": "2026-12-15T19:32:17.635Z"
+          "checkedAt": "2026-12-23T05:59:47.929Z"
         },
         {
           "id": "worksheet",
@@ -25307,8 +25629,8 @@
           "action": null,
           "userCanonical": "https://worksheet.live/guides/free-printable-worksheets",
           "googleCanonical": "https://worksheet.live/guides/free-printable-worksheets",
-          "lastCrawlTime": "2026-11-18T15:56:58Z",
-          "checkedAt": "2026-12-14T14:04:01.573Z"
+          "lastCrawlTime": "2026-12-20T02:18:54Z",
+          "checkedAt": "2026-12-22T06:43:34.159Z"
         },
         {
           "id": "worksheet",
@@ -25648,7 +25970,7 @@
         }
       ],
       "totalPages": 65,
-      "sweepCompletedAt": "2026-12-18T11:43:17.798Z"
+      "sweepCompletedAt": "2026-12-24T12:52:23.998Z"
     }
   ]
 }
